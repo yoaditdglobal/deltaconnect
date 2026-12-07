@@ -34,6 +34,7 @@
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none !important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:var(--nav-h)}
 body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
 img{max-width:100%;display:block}
@@ -191,6 +192,11 @@ p{text-wrap:pretty}
 .evmeta svg{width:15px;height:15px;stroke:var(--mint);fill:none;stroke-width:2;flex:none}
 .evcard .btn{margin-top:22px;width:100%}
 .evempty{margin-top:40px;text-align:center;border:1px dashed rgba(255,255,255,.22);border-radius:var(--r-lg);padding:44px 28px;color:rgba(255,255,255,.75)}
+.evempty{max-width:640px;margin-inline:auto;font-size:17px;line-height:1.6}
+.evempty__tag{display:inline-flex;align-items:center;gap:9px;font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mint);border:1px solid color-mix(in srgb,var(--mint) 48%,transparent);border-radius:999px;padding:8px 14px;margin-bottom:18px}
+.evempty__tag::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.evempty__tag::before{animation:none}}
 .evempty b{display:block;font:600 22px/1.2 var(--display);color:#fff;margin-bottom:8px}
 .evempty .btn{margin-top:22px}
 

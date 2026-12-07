@@ -43,37 +43,18 @@ window.DELTA_CONNECT_EVENTS = [
     image: "assets/img/live-shopify-webinar.png",
     imageAlt: "Hannah Johnson from Shopify presenting, with Dani Mechlowitz and Suri Leitner from Delta Fulfilment",
     imagePosition: "50% 40%"   // trims the YouTube bars off this screenshot
-  },
-  {
-    title: "Delta Connect Live: what's working after peak",
-    type: "online",
-    date: "2027-01-21",
-    time: "12:00 – 12:45 GMT",
-    location: "Online · live session",
-    summary: "A 45-minute live session with founders and operators on what this peak taught them, and what they're changing for 2027. Bring your questions.",
-    link: "",
-    placeholder: true
-  },
-  {
-    title: "Delta Connect Live: growing beyond your own site",
-    type: "online",
-    date: "2027-02-25",
-    time: "12:00 – 12:45 GMT",
-    location: "Online · live session",
-    summary: "Marketplaces, retail and wholesale: how consumer brands are adding channels without breaking their operation.",
-    link: "",
-    placeholder: true
-  },
-  {
-    title: "Delta Connect Summit — Spring 2027",
-    type: "in-person",
-    date: "2027-04-22",
-    dateLabel: "Spring 2027",
-    time: "Evening · details soon",
-    location: "Venue TBC",
-    summary: "Our next evening for the Delta Connect community: a short keynote, a fireside chat with a founder, then food, drinks and conversation.",
-    link: "",
-    linkLabel: "Register interest",
-    placeholder: true
   }
+
+  // No upcoming events yet: the page shows a "coming soon" message.
+  // To add one, put a comma after the } above and paste a block like this:
+  //
+  // {
+  //   title: "Delta Connect Live: your topic",
+  //   type: "online",
+  //   date: "2027-03-18",
+  //   time: "12:00 – 12:45 GMT",
+  //   location: "Online · live session",
+  //   summary: "One or two sentences on what it's about.",
+  //   link: "https://..."
+  // }
 ];
