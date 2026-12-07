@@ -63,7 +63,7 @@ window.DELTA_CONNECT_EVENTS = [
     date: "2027-04-22",
     dateLabel: "Spring 2027",
     time: "Evening · details soon",
-    location: "London · venue TBC",
+    location: "Venue TBC",
     summary: "Our next evening for the Delta Connect community: a short keynote, a fireside chat with a founder, then food, drinks and conversation.",
     link: "",
     linkLabel: "Register interest",
