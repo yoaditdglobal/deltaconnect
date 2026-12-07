@@ -147,10 +147,18 @@ p{text-wrap:pretty}
 .fmt__media--online{display:grid;place-items:center;background:var(--charcoal)}
 .fmt__media--online::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 100% at 90% -10%,rgba(43,124,255,.40),transparent 60%),radial-gradient(60% 100% at -10% 110%,rgba(18,193,145,.34),transparent 60%)}
 .fmt__media--online::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px}
-.screen{position:relative;z-index:2;width:62%;aspect-ratio:16/10;border-radius:14px;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04);display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:10px}
-.screen span{border-radius:8px;background:rgba(255,255,255,.08)}
-.screen span:first-child{grid-row:span 2;background:linear-gradient(135deg,rgba(18,193,145,.35),rgba(43,124,255,.35))}
-.screen .live{position:absolute;top:-13px;left:14px;font:600 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;background:var(--grad);color:#06210f;padding:7px 11px;border-radius:999px}
+/* call-window mockup framing a real Delta Connect Live recording */
+.win{position:relative;z-index:2;display:block;width:88%;border-radius:12px;overflow:hidden;background:#06080c;border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 60px -24px rgba(0,0,0,.7),0 0 0 6px rgba(255,255,255,.03);transition:transform .5s var(--ease)}
+.win:hover{transform:translateY(-4px) scale(1.015)}
+.win__bar{height:28px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#151922;border-bottom:1px solid rgba(255,255,255,.08)}
+.win__bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.2)}
+.win__bar i:first-child{background:#ff5f57}.win__bar i:nth-child(2){background:#febc2e}.win__bar i:nth-child(3){background:#28c840}
+.win__bar span{flex:1;min-width:0;margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.04em;color:rgba(255,255,255,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win__bar b{flex:none;display:inline-flex;align-items:center;gap:6px;font:600 10px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#06210f;background:var(--grad);padding:5px 8px;border-radius:999px}
+.win__bar b::before{content:"";width:6px;height:6px;border-radius:50%;background:#06210f}
+/* crop the YouTube title bar and controls out of the 800×441 screenshot */
+.win__view{position:relative;aspect-ratio:800/336;overflow:hidden}
+.win__view img{position:absolute;left:0;top:-12.5%;width:100%;height:auto;max-width:none}
 .fmt__b{padding:clamp(28px,3vw,40px);display:flex;flex-direction:column;flex:1}
 .fmt__tag{align-self:flex-start;font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);background:var(--paper-3);border:1px solid var(--line);padding:8px 13px;border-radius:999px;margin-bottom:20px}
 .fmt h3{font-size:clamp(26px,2.6vw,34px)}
