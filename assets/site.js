@@ -101,10 +101,12 @@
     pastList.innerHTML = past.map(function (e) {
       var d = parseDate(e.date);
       var rec = safeUrl(e.recording);
-      return '<div class="pastrow"><span class="d">' + d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() + "</span>" +
-        '<span class="t">' + esc(e.title) + (e.summary ? "<small>" + esc(e.summary) + "</small>" : "") + "</span>" +
-        (rec ? '<a href="' + esc(rec) + '" target="_blank" rel="noopener">Watch the replay →</a>' : '<span class="evtype' + (isOnline(e) ? " evtype--online" : "") + '">' + typeLabel(e) + "</span>") +
-        "</div>";
+      return '<article class="pastrow reveal">' +
+        '<div class="pastrow__meta"><span class="evtype' + (isOnline(e) ? " evtype--online" : "") + '">' + typeLabel(e) + "</span>" +
+        '<span class="d">' + d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() + "</span></div>" +
+        '<div class="t"><h3>' + esc(e.title) + "</h3>" + (e.summary ? "<p>" + esc(e.summary) + "</p>" : "") + "</div>" +
+        (rec ? '<a class="btn" href="' + esc(rec) + '" target="_blank" rel="noopener">▶ Watch the replay</a>' : "") +
+        "</article>";
     }).join("");
     pastList.hidden = false;
   }

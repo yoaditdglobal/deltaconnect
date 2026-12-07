@@ -28,6 +28,16 @@
    ========================================================= */
 window.DELTA_CONNECT_EVENTS = [
   {
+    title: "Delta Connect Live × Shopify: Black Friday buyers to lifetime subscribers",
+    type: "online",
+    date: "2026-11-04",
+    time: "14:00 – 14:45 GMT",
+    location: "Online · live webinar",
+    summary: "Hannah Johnson, Senior Customer Success Manager at Shopify, on what Shopify saw working for subscription brands this peak and how to keep the customers Black Friday brings in.",
+    link: "https://deltaconnectlive.netlify.app/",
+    recording: "https://deltaconnectlive.netlify.app/"
+  },
+  {
     title: "Delta Connect Live: what's working after peak",
     type: "online",
     date: "2027-01-21",
