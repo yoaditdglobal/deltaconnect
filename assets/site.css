@@ -117,9 +117,6 @@ p{text-wrap:pretty}
 .hero h1{color:#fff;max-width:15ch}
 .hero__sub{font-size:clamp(18px,1.5vw,23px);color:rgba(255,255,255,.74);max-width:44ch;margin-top:24px;line-height:1.45}
 .hero__cta{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px}
-.hero__next{margin-top:28px;font-family:var(--mono);font-size:14px;letter-spacing:.03em;color:rgba(255,255,255,.62)}
-.hero__next a{color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
-.hero__next a:hover{border-color:var(--mint)}
 @media(max-width:880px){
   .hero__grid{grid-template-columns:1fr;min-height:0}
   .hero__copy{order:2;max-width:none;align-items:center;text-align:center;padding:clamp(44px,8vw,64px) var(--pad)}

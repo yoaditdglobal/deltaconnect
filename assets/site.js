@@ -86,15 +86,6 @@
     });
   }
 
-  // hero line: "Next up: ..."
-  var next = document.getElementById("hero-next");
-  if (next && upcoming.length) {
-    var n = upcoming[0], nd = parseDate(n.date);
-    var when = n.dateLabel || (nd.getDate() + " " + MONTHS[nd.getMonth()] + " " + nd.getFullYear());
-    next.innerHTML = "Next up · " + typeLabel(n) + " · " + esc(when) + ' — <a href="#events">' + esc(n.title) + "</a>";
-    next.hidden = false;
-  }
-
   // past events listed in events.js (the July 2026 Summit has its own recap card)
   var pastList = document.getElementById("pastlist");
   if (pastList && past.length) {
