@@ -96,8 +96,9 @@ p{text-wrap:pretty}
 .nav__links a{font-size:15px;font-weight:500;color:rgba(255,255,255,.78);padding:9px 14px;border-radius:9px;transition:color .2s,background-color .2s}
 .nav__links a:hover{color:#fff;background:rgba(255,255,255,.1)}
 .nav__cta{margin-left:auto}
+.nav__cta .btn{white-space:nowrap}
 @media(max-width:980px){.nav__links{display:none}}
-@media(max-width:420px){.nav__cta .btn{padding:12px 18px;font-size:15px}.brand .nm{font-size:16px}}
+@media(max-width:420px){.nav__in{gap:14px}.nav__cta .btn{padding:11px 16px;font-size:15px}.nav__cta .arr{display:none}.brand .nm{font-size:16px}}
 
 /* ---------- HERO ---------- */
 /* the nav is sticky and translucent; pull the hero up under it so no white seam shows */
@@ -115,9 +116,6 @@ p{text-wrap:pretty}
 .hero-powered img{height:34px;width:auto;opacity:.95}
 .hero h1{color:#fff;max-width:15ch}
 .hero__sub{font-size:clamp(18px,1.5vw,23px);color:rgba(255,255,255,.74);max-width:44ch;margin-top:24px;line-height:1.45}
-.hero__meta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
-.chip{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:15px;letter-spacing:.03em;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:11px 18px;border-radius:999px}
-.chip svg{width:17px;height:17px;stroke:var(--mint);flex:none}
 .hero__cta{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px}
 .hero__next{margin-top:28px;font-family:var(--mono);font-size:14px;letter-spacing:.03em;color:rgba(255,255,255,.62)}
 .hero__next a{color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
@@ -128,7 +126,7 @@ p{text-wrap:pretty}
   .hero__visual{order:1;height:clamp(240px,42vw,360px)}
   .hero__visual::before{background:linear-gradient(0deg,var(--charcoal),rgba(15,19,27,.25) 40%,transparent 70%)}
   .hero__visual::after{display:none}
-  .hero-powered,.hero__meta,.hero__cta{justify-content:center}
+  .hero-powered,.hero__cta{justify-content:center}
 }
 @media(max-width:560px){.hero__cta{flex-direction:column;width:100%}.hero__cta .btn{width:100%}}
 
