@@ -92,10 +92,14 @@
     pastList.innerHTML = past.map(function (e) {
       var d = parseDate(e.date);
       var rec = safeUrl(e.recording);
-      return '<article class="pastrow reveal">' +
-        '<div class="pastrow__meta"><span class="evtype' + (isOnline(e) ? " evtype--online" : "") + '">' + typeLabel(e) + "</span>" +
+      var img = /^[\w\/.-]+\.(png|jpe?g|webp)$/i.test(e.image || "") ? e.image : "";
+      var pic = img ? '<img src="' + esc(img) + '" alt="' + esc(e.imageAlt || e.title) + '" loading="lazy"' +
+        (e.imagePosition ? ' style="object-position:' + esc(e.imagePosition) + '"' : "") + ">" : "";
+      return '<article class="pastrow reveal' + (img ? " pastrow--img" : "") + '">' +
+        (img ? (rec ? '<a class="pastrow__img" href="' + esc(rec) + '" target="_blank" rel="noopener" tabindex="-1">' + pic + "</a>" : '<div class="pastrow__img">' + pic + "</div>") : "") +
+        '<div class="t"><div class="pastrow__meta"><span class="evtype' + (isOnline(e) ? " evtype--online" : "") + '">' + typeLabel(e) + "</span>" +
         '<span class="d">' + d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() + "</span></div>" +
-        '<div class="t"><h3>' + esc(e.title) + "</h3>" + (e.summary ? "<p>" + esc(e.summary) + "</p>" : "") + "</div>" +
+        "<h3>" + esc(e.title) + "</h3>" + (e.summary ? "<p>" + esc(e.summary) + "</p>" : "") + "</div>" +
         (rec ? '<a class="btn" href="' + esc(rec) + '" target="_blank" rel="noopener">▶ Watch the replay</a>' : "") +
         "</article>";
     }).join("");

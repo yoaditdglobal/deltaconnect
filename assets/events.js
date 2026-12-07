@@ -22,6 +22,10 @@
                 "Join the community" form instead.
      linkLabel  Optional button text. Default: "Register".
      recording  Optional. For past online events: a replay link.
+     image      Optional. Picture shown on the past-event card,
+                e.g. "assets/img/my-webinar.png" (put the file in
+                assets/img/). imageAlt describes it for screen
+                readers; imagePosition nudges the crop ("50% 40%").
      placeholder  true shows a yellow "Placeholder" badge so a
                 sample can't be mistaken for a real event.
                 Delete the line once the details are real.
@@ -35,7 +39,10 @@ window.DELTA_CONNECT_EVENTS = [
     location: "Online · live webinar",
     summary: "Hannah Johnson, Senior Customer Success Manager at Shopify, on what Shopify saw working for subscription brands this peak and how to keep the customers Black Friday brings in.",
     link: "https://deltaconnectlive.netlify.app/",
-    recording: "https://deltaconnectlive.netlify.app/"
+    recording: "https://deltaconnectlive.netlify.app/",
+    image: "assets/img/live-shopify-webinar.png",
+    imageAlt: "Hannah Johnson from Shopify presenting, with Dani Mechlowitz and Suri Leitner from Delta Fulfilment",
+    imagePosition: "50% 40%"   // trims the YouTube bars off this screenshot
   },
   {
     title: "Delta Connect Live: what's working after peak",
